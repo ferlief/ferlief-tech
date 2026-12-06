@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-05T17:33:07Z",
+  "atualizado_em": "2026-12-06T17:30:12Z",
   "projetos": [
     {
       "repo": "anatomia",
@@ -25,9 +25,9 @@
       "repo": "ferlief-tech",
       "url": "https://github.com/ferlief/ferlief-tech",
       "ultimo_commit": {
-        "sha": "ebdd797",
+        "sha": "4ee6185",
         "mensagem": "chore: update activity feed",
-        "data": "2026-12-04T17:29:02Z"
+        "data": "2026-12-05T17:33:07Z"
       },
       "resultado": null
     }
